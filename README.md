@@ -1,5 +1,7 @@
 # Token Refresh & Usage Proxy Service (cc-switch 适配版)
 
+[🇺🇸 English](./README_EN.md) | [🇨🇳 中文](./README.md)
+
 这是一个通用的本地中间件服务，专门为 **cc-switch** 等无法处理复杂 Token 刷新逻辑的工具设计。
 
 ## 关于 cc-switch
